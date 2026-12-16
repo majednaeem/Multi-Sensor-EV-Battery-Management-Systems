@@ -14,9 +14,9 @@ DallasTemperature sensors(&oneWire);
 #define VOLTAGE_PIN 35
 #define RELAY_PIN 18
 
-const char* ssid      = "Connected";
-const char* password  = "WifiBd197@";
-const char* scriptURL = "https://script.google.com/macros/s/AKfycbynDIJUN2i0Ep5xa6d7foKhfU2_UYV_GNRcy56BUG_sXk00lynbUlGURd5y5cg09NBT/exec";
+const char* ssid      = "YOUR_WIFI_NAME";      // set your Wi-Fi name
+const char* password  = "YOUR_WIFI_PASSWORD";  // set your Wi-Fi password
+const char* scriptURL = "YOUR_GOOGLE_APPS_SCRIPT_URL"; // your Apps Script web-app /exec URL
 
 float current_mA, temp_c;
 int gasValue;
